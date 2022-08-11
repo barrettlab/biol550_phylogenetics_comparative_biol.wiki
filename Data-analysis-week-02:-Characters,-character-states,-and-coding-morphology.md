@@ -75,11 +75,11 @@ These are non-applicable character states, which are equivalent to missing data.
 
 # QUESTION 2
 
-*A. Which character states were synapomorphies for which branches? Do these make sense, given how you coded them? Why/why not?
+*A. Which character states were synapomorphies for which branches? Do these make sense, given how you coded them? Why/why not?*
 
-*B. Are there any characters that show up on multiple branches? What do we call these instances (from lecture), and how would you explain them?
+*B. Are there any characters that show up on multiple branches? What do we call these instances (from lecture), and how would you explain them?*
 
-*C. How might you improve or expand upon your coding (i.e. number of characters, method for coding character states, etc.) to improve resolution of your tree?
+*C. How might you improve or expand upon your coding (i.e. number of characters, method for coding character states, etc.) to improve resolution of your tree?*
 
 11. __Branch Support Values__ Now, click the paintbrush icon at top to clear all trees. Choose 'Analyze > Resampling' and then choose the 'Bootstrap' button. Click 'Absolute frequency' and unclick 'Frequency differences (GC)'. Set the number of replicates to 1000 and press ok. Save the tree as before and stick into a doc or ppt. __Repeat__ the analysis, instead, only with 'Frequency differences (GC)' checked but not 'Absolute frequency.' Save as above, so you can compare the two trees.
 
