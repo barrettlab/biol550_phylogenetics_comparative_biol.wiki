@@ -70,4 +70,13 @@ These are non-applicable character states, which are equivalent to missing data.
 
 10. Now, choose 'Optimize > Synapomorphies > Map Synapomorphies'. You should see a tree or trees with numbers at the branches. These are how the characters were optimized on the tree based on Parsimony. To save, press 'm' and save as an .emf file (extended metafile). You can drag this file into an open word document or better yet, powerpoint. Right click and select 'edit picture' which will let you manipulate the file.
 
+# QUESTION 2
+A. Which character states were synapomorphies for which branches? Do these make sense, given how you coded them? Why/why not?
+B. Are there any characters that show up on multiple branches? What do we call these instances (from lecture), and how would you explain them?
+C. How might you improve or expand upon your coding (i.e. number of characters, method for coding character states, etc.) to improve resolution of your tree?
+
+11. __Branch Support Values__ Now, click the paintbrush icon at top to clear all trees. Choose 'Analyze > Resampling' and then choose the 'Bootstrap' button. Click 'Absolute frequency' and unclick 'Frequency differences (GC)'. Set the number of replicates to 1000 and press ok. Save the tree as before and stick into a doc or ppt. __Repeat__ the analysis, instead, only with 'Frequency differences (GC)' checked but not 'Absolute frequency.' Save as above, so you can compare the two trees.
+
+12. __Assessing character conflict__ As we will learn in lecture, bootstrapping is a way of quantifying confidence in branches across the tree. Higher values (close to 100) mean higher branch support, and more confidence in a particular clade in the tree. Basically, this is the __Absolute frequency__ of a clade among 1000 resampled trees. This tells us a lot, but does not tell us much about conflict among characters for certain branches. __Frequency difference (GC)__, however, does tell us a bit more. This tells us about the "difference between the frequency with which a given group is retrieved among the bootstrap replicates and the __most frequent contradictory group__, thus giving a different (i.e.'conflict-aware') account of resampling support compared with absolute frequencies.
+
 
