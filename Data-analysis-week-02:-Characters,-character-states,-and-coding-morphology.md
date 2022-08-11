@@ -63,6 +63,8 @@ These are non-applicable character states, which are equivalent to missing data.
 8. __A basic tree search with random addition sequences (RAS) and tree bisection-reconnection branch swapping (TBR)__. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.)' to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
 9. __Congrats, you just constructed your first parsimony tree!__. 
 
+
+
 # QUESTION 1
 
 *A. How many trees did you recover, and what does it mean if you had >1 tree?*
@@ -71,7 +73,11 @@ These are non-applicable character states, which are equivalent to missing data.
 
 *C. Based on what you know about these different species of fish, does your tree make sense? Why/why not?* 
 
+
+
 10. Now, choose 'Optimize > Synapomorphies > Map Synapomorphies'. You should see a tree or trees with numbers at the branches. These are how the characters were optimized on the tree based on Parsimony. To save, press 'm' and save as an .emf file (extended metafile). You can drag this file into an open word document or better yet, powerpoint. Right click and select 'edit picture' which will let you manipulate the file.
+
+
 
 # QUESTION 2
 
