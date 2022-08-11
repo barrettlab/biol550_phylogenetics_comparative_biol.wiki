@@ -51,6 +51,10 @@ YePerch	11100100211
 GrPick	1000?000201
 RoBass	11101100211
 ```
+### What do you think the '?' means? 
+
+These are non-applicable character states, which are equivalent to missing data. For example, if 'Color of Anal Fin' is a character with states 0 = white and 1 = black, and a species lacks an anal fin, just use '?' for that character state.
+
 
 4. Once your matrix is complete, you can copy/paste into a text file (the template TNT file from the link above). Find/replace tab characters ('\t') with nothing, and make sure there is a tab or spaces between the taxon names but not between the character states, as above.
 5. Now, change the first number in the header of the TNT file to the number of characters you define (so 9 from above), leave a space, and then change the second number to the number of taxa (8, from the example above). Otherwise, TNT will yell at you when you try to load the data file. __Save your file__.
