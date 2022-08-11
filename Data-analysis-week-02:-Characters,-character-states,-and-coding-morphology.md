@@ -123,8 +123,8 @@ p/;
 
 *A. What does branch support look like overall in your tree, and which branches received the highest support? Why, based on your character coding, do you think this is the case?*
 
-*B. Compare your boostrap trees: are there branches that received high support for absolute frequencies? How do the GC frequencies for the branches compare? Are GC support values generally higher or lower than absolute support and why?
+*B. Compare your boostrap trees: are there branches that received high support for absolute frequencies? How do the GC frequencies for the branches compare? Are GC support values generally higher or lower than absolute support and why?*
 
-*For branches where there is a difference between Abs/GC support, how does this relate to the tree in which you mapped synapomorphies? Can you see any correlations between the mapped synapomorphies and Abs/GC discrepancies? Why do you think that is the case (hint, the term 'conflict' should be appropriate here, potentially)?
+*C. For branches where there is a difference between Abs/GC support, how does this relate to the tree in which you mapped synapomorphies? Can you see any correlations between the mapped synapomorphies and Abs/GC discrepancies? Why do you think that is the case (hint, the term 'conflict' should be appropriate here, potentially)?*
 
 
