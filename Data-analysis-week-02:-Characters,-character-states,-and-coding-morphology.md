@@ -7,12 +7,38 @@
 
 ## Materials/software needed:
 
-*Before you start: create a folder on your desktop, or somewhere else, called __Biol550_analysis__*
+*Before you start: create a folder on your desktop, or somewhere else, called __Biol550_analysis__*. You can keep all data, files, output/results, and software here, unless you have a more organized approach (which I would encourage!).
 
 1. A decent text editor. I suggest [Notepad++](https://notepad-plus-plus.org/downloads/) for windows users and [BBedit](https://www.barebones.com/products/bbedit/) for mac users.
 2. [The fish](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9310471/Fish_character_coding.pptx)
-3. A template .tnt file, where you will enter your formatted data matrix
+3. [A template .tnt file](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9310658/example_morph.txt), where you will enter your formatted data matrix
 4. MS excel (or you can build you matrix in a text editor, but excel is easier)
-5. Download TNT and install it in your Biol550_analysis folder
+5. [Download TNT](http://www.lillo.org.ar/phylogeny/tnt/) and install it in your Biol550_analysis folder
+
+## Procedure
+1. Choose your __Outgroup__ species. This may take some time to think about, as you choose your characters. Basically, the outgroup species should be the one most distant to all of the other species, and at least for this exercise, should mainly represent primitive, or plesiomorphic, character states. One way to do this, for example, is to choose a genus outside of your genus of interest, or to choose the species with the most zeroes for character states (this gets much more complicated in actual research).
+2. Define at least __ten characters and their states__ (code as 0/1/2. etc.), e.g.:
+```bash
+1. Body length:width ratio
+   0 - less than 2
+   1 - more than 2
+
+2. Eye color
+   0 - black
+   1 - green/yellow/red
+```
+3. When you finish choosing your characters and defining their states, create a matrix of taxa x characters (excel makes this easy); a hypothetical example:
+```bash
+Species_A     000101111
+Species_B     001110111
+Species_C     001101111
+Outgroup      010000000
+```
+4. Once your matrix is complete, you can copy/paste into a text file (the template TNT file from the link above). Find/replace tab characters ('\t') with nothing, and make sure there is a tab or spaces between the taxon names but not between the character states, as above.
+5. Now, change the first number in the header of the TNT file to the number of characters you define (so 9 from above), leave a space, and then change the second number to the number of taxa (8, from the example above). Otherwise, TNT will yell at you when you try to load the data file. __Save your file__.
+6. Open TNT, then choose 'File > Open input file.' Choose your data file. It should execute without errors; let me know if you get any error messages (almost always a formatting issue with the data file).
+7. From the 'Data' dropdown, choose 'Outgroup' and then select your preferred outgroup taxon.
+8. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.) to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
+
 
 
