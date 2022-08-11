@@ -36,9 +36,9 @@ Outgroup      010000000
 ```
 4. Once your matrix is complete, you can copy/paste into a text file (the template TNT file from the link above). Find/replace tab characters ('\t') with nothing, and make sure there is a tab or spaces between the taxon names but not between the character states, as above.
 5. Now, change the first number in the header of the TNT file to the number of characters you define (so 9 from above), leave a space, and then change the second number to the number of taxa (8, from the example above). Otherwise, TNT will yell at you when you try to load the data file. __Save your file__.
-6. Open TNT, then choose 'File > Open input file.' Choose your data file. It should execute without errors; let me know if you get any error messages (almost always a formatting issue with the data file).
-7. From the 'Data' dropdown, choose 'Outgroup' and then select your preferred outgroup taxon.
-8. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.) to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
+6. __Loading your data__. Open TNT, then choose 'File > Open input file.' Choose your data file. It should execute without errors; let me know if you get any error messages (almost always a formatting issue with the data file).
+7. __Choosing an outgroup__. From the 'Data' dropdown, choose 'Outgroup' and then select your preferred outgroup taxon.
+8. __A basic tree search with random addition sequences (RAS) and tree bisection-reconnection branch swapping (TBR)__. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.) to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
 
 
 
