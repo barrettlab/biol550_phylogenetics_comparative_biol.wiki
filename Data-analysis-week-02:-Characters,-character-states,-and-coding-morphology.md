@@ -10,7 +10,7 @@
 *Before you start: create a folder on your desktop, or somewhere else, called __Biol550_analysis__*. You can keep all data, files, output/results, and software here, unless you have a more organized approach (which I would encourage!).
 
 1. A decent text editor. I suggest [Notepad++](https://notepad-plus-plus.org/downloads/) for windows users and [BBedit](https://www.barebones.com/products/bbedit/) for mac users.
-2. [The fish](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9310471/Fish_character_coding.pptx)
+2. [The fish](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9311977/Fish_character_coding.pptx)
 3. [A template .tnt file](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9310658/example_morph.txt), where you will enter your formatted data matrix
 4. MS excel (or you can build you matrix in a text editor, but excel is easier)
 5. [Download TNT](http://www.lillo.org.ar/phylogeny/tnt/) and install it in your Biol550_analysis folder
@@ -38,7 +38,5 @@ Outgroup      010000000
 5. Now, change the first number in the header of the TNT file to the number of characters you define (so 9 from above), leave a space, and then change the second number to the number of taxa (8, from the example above). Otherwise, TNT will yell at you when you try to load the data file. __Save your file__.
 6. __Loading your data__. Open TNT, then choose 'File > Open input file.' Choose your data file. It should execute without errors; let me know if you get any error messages (almost always a formatting issue with the data file).
 7. __Choosing an outgroup__. From the 'Data' dropdown, choose 'Outgroup' and then select your preferred outgroup taxon.
-8. __A basic tree search with random addition sequences (RAS) and tree bisection-reconnection branch swapping (TBR)__. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.) to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
-
-
+8. __A basic tree search with random addition sequences (RAS) and tree bisection-reconnection branch swapping (TBR)__. Now, conduct a heuristic search: 'Analyze > Traditional search.' In the box that opens, set 'repls. (number of add. seqs.)' to 100. Choose under 'Swapping algorithm > TBR'. Now, press search. 
 
