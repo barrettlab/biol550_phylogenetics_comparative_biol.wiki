@@ -4,7 +4,7 @@
 3. You will __code the characters__, then enter the character states into a specific file format, for analysis with TNT, a program that conducts Parsimony analysis.
 4. Then, you will make a tree figure, with the images of the fish pasted on, and interpret the figure.
 5. Lastly, we will answer a set of __questions__, (1-3).
-6. __*Provide your answers (and tree images) as a word doc, ppt presentation, or pdf.*__
+6. __*Provide your answers (including character state definitions, your data matrix, tree images, and written answers) as a word doc, ppt presentation, or pdf.*__
 
 ## Materials/software needed:
 
