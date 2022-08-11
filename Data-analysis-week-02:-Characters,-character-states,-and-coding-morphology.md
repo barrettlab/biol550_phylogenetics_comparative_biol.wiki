@@ -67,6 +67,8 @@ These are non-applicable character states, which are equivalent to missing data.
 
 # QUESTION 1
 
+## Here and following: please include images of your trees in your answers. If you want to be really fancy, you can copy the images from the fish ppt slide and paste at the tree tips, but this isn't necessary.
+
 *A. How many trees did you recover, and what does it mean if you had >1 tree?*
 
 *B. What is/are the length(s) of your shortest tree(s)? What does tree length represent?*
