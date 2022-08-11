@@ -3,7 +3,8 @@
 2. You will be given an image set of __14 species of fish__, which you will use to code at least __10 characters__ that vary among them.
 3. You will __code the characters__, then enter the character states into a specific file format, for analysis with TNT, a program that conducts Parsimony analysis.
 4. Then, you will make a tree figure, with the images of the fish pasted on, and interpret the figure.
-5. Lastly, we will answer a set of __questions__, at the end of this wiki.
+5. Lastly, we will answer a set of __questions__, (1-3).
+6. __*Provide your answers (and tree images) as a word doc, ppt presentation, or pdf.*__
 
 ## Materials/software needed:
 
