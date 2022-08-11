@@ -91,4 +91,12 @@ These are non-applicable character states, which are equivalent to missing data.
 
 12. __Assessing character conflict__ As we will learn in lecture, bootstrapping is a way of quantifying confidence in branches across the tree. Higher values (close to 100) mean higher branch support, and more confidence in a particular clade in the tree. Basically, this is the __Absolute frequency__ of a clade among 1000 resampled trees. This tells us a lot, but does not tell us much about conflict among characters for certain branches. __Frequency difference (GC)__, however, does tell us a bit more. This tells us about the "difference between the frequency with which a given group is retrieved among the bootstrap replicates and the __most frequent contradictory group__," thus giving a different (i.e.'conflict-aware') account of resampling support compared with absolute frequencies.
 
+# QUESTION 3
+
+*A. What does branch support look like overall in your tree, and which branches received the highest support? Why, based on your character coding, do you think this is the case?*
+
+*B. Compare your boostrap trees: are there branches that received high support for absolute frequencies? How do the GC frequencies for the branches compare? Are GC support values generally higher or lower than absolute support and why?
+
+*For branches where there is a difference between Abs/GC support, how does this relate to the tree in which you mapped synapomorphies? Can you see any correlations between the mapped synapomorphies and Abs/GC discrepancies? Why do you think that is the case (hint, the term 'conflict' should be appropriate here, potentially)?
+
 
