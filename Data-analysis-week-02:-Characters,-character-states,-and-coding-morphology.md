@@ -53,7 +53,7 @@ RoBass	11101100211
 ```
 ### What do you think the '?' means? 
 
-These are non-applicable character states, which are equivalent to missing data. For example, if 'Color of Anal Fin' is a character with states 0 = white and 1 = black, and a species lacks an anal fin, just use '?' for that character state.
+These are non-applicable character states, which are equivalent to missing data. For example, if 'Color of Anal Fin' is a character with states 0 = white and 1 = black, and some species lack an anal fin, just use '?' for that character state and those species.
 
 
 4. Once your matrix is complete, you can copy/paste into a text file (the template TNT file from the link above). Find/replace tab characters ('\t') with nothing, and make sure there is a tab or spaces between the taxon names but not between the character states, as above.
