@@ -6,8 +6,22 @@ The objective of this exercise is to familiarize you with the structure of phylo
 1. **Download R**: https://www.r-project.org/ 
 2. **Download and install RStudio**: https://www.rstudio.com/products/rstudio/download/
 
-•	Set up a folder (on your desktop, or somewhere easy to access) as your working directory.  
-•	Navigate to this directory (Session > set working directory; OR, setwd(path/to/my/directory)
+- Set up a folder (on your desktop, or somewhere easy to access) as your working directory.  
+- Navigate to this directory (Session > set working directory; OR, setwd(path/to/my/directory)
+- Important R skill: install a package from CRAN, the Comprehensive R Archive Network
+```bash
+install.packages("package_name")   ### You need the double quotes here!!!
+e.g. install.packages("phytools")
+```
+
+- Another important skill: loading libraries
+
+```bash
+library(package_name)   ### quotes here are optional
+e.g. library(phytools)
+```
+
+
 
 3. **Download FigTree**: https://github.com/rambaut/figtree/releases 
 
