@@ -115,6 +115,16 @@ The files ending in 'iqtree' contain all the info from your analyses. Grab these
 
 # Part 2. Coalescent analysis with SVDQuartets
 
+Now, let's analyze the other (fourth) dataset, Dataset_S4_ISSRseq_SNPs.nex
+
+This is a dataset composed of nuclear SNPs (single nucleotide polymorphisms) for four putative species of heterotrophic orchid in the Corallorhiza striata species complex. The dataset is not an alignment per se, but a file of all variant positions that were sequenced with a new method we published last year
+
+[ISSRseq, Sinn, Simon et al., 2022, Methods in Ecol & Evol](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.13784)
+
+[Corallorhiza striata](https://goorchids.northamericanorchidcenter.org/species/corallorhiza/striata/)
+
+# OK, let's begin
+
 ## start paup
 
 ```bash
@@ -130,6 +140,8 @@ execute Dataset_S4_ISSRseq_SNPs.nex
 ```bash
 ## Run svdquartets with 500 std bootstraps, coalescent model (default), sampling all quartets
 svdq evalQuartets=all bootstrap=standard nreps=100 nthreads=10 treefile=striata_coalescent.tre;
+
+# This may run for about 20-30 minutes!
 ```
 
 ```bash
@@ -149,6 +161,18 @@ contree all/strict=no majrule=yes usetreewts=yes treefile=bootMajRule_10.tre;
 
 ## Now you can edit the trees in Geneious or FigTree. You can select the node leading to all 'CA' accessions and reroot.
 ```
+
+# Part 3. Homework 2 Questions.
+
+1. Include all five of your trees, labeled. (There should be atp1, atp6, concatenated atp1 & 6, svdq coalescent tree, and svd concatenated tree). Make sure you present each as a phylogram if possible, and display bootstrap values.
+
+2. ML: What is the best fit model for each tree (atp1, atp6, concatenated)? How do you know and what criterion does IQtree use to determine this?
+
+3. ML: How do branch support and branch lengths vary between the trees for atp1 and atp6? What do you predict the effect will be on both in the analysis based on concatenated data? How do these metric compare among the concatenated and single-locus data?
+
+4. Can you see any conflicting relationships between the 2 atp single locus trees? Are these conflict supported? How are they "resolved" in the concatenated tree? How does branch support change in the concatenated tree compared to each single-locus tree?
+
+5: svdquartets:  
 
 
 
