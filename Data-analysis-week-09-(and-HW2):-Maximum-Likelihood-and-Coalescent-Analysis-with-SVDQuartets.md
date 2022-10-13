@@ -172,7 +172,11 @@ contree all/strict=no majrule=yes usetreewts=yes treefile=bootMajRule_10.tre;
 
 4. Can you see any conflicting relationships between the 2 atp single locus trees? Are these conflict supported? How are they "resolved" in the concatenated tree? How does branch support change in the concatenated tree compared to each single-locus tree?
 
-5: svdquartets:  
+5. svdquartets: How do support values differ among the coalescent (each locus independent, unlinked) and concatenation (single-locus) svdq trees?
+
+6. svdquartets: Which would you expect to have higher boostrap support, generally speaking, and why?
+
+7. svdquartets: Which of the two would you generally place more confidence in, given what you know about the dataset, and why?
 
 
 
