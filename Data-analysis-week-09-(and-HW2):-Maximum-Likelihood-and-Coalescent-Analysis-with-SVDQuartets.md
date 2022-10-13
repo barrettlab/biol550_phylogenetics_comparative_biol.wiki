@@ -1,4 +1,10 @@
+# Before getting started, download a terminal application (windows users)
 
+[Windows: MobaXterm](https://mobaxterm.mobatek.net/)
+
+Mac users, just open your 'terminal' application
+
+[Both mac and windows, you can also install filezilla to drag/drop files](https://filezilla-project.org/)
 
 # How do I log into a remote server?
 
@@ -50,7 +56,7 @@ ls -lh
 # OK, cool. Now I'm ready to start doing stuff.
 ```
 
-# Maximum likelihood analysis with IQtree2
+# Part 1. Maximum likelihood analysis with IQtree2
 
 You'll find three alignments in your directory:
 
@@ -58,7 +64,7 @@ You'll find three alignments in your directory:
 2. atp6.fasta
 3. concatenated_atp1_atp6.fasta
 
-These are two plant mitochondrial genes that have already been aligned. Because they are mitochondrial (haploid) loci, they are linked as a single locus, so we can concatenate them.
+These are two plant mitochondrial genes that have already been aligned, across members of the order Poales, which contains grasses, sedges, rushes, and many other families. Because they are mitochondrial (haploid) loci, they are linked as a single locus, so we can concatenate them.
 
 In other words, they should follow the same history, unlike e.g. two unlinked nuclear loci on different chromosomes.
 
@@ -77,26 +83,39 @@ Here are some links:
 ## Build a tree for atp1
 
 ```bash
-iqtree -s atp1.fasta -m MFP -bb 100
+iqtree2 -s atp1.fasta -m MFP -bb 1000 -nt 4
 
 # where:
 # -s = your input data
 # -m = your best fit substitution model
 # -m MFP tells IQtree to fit a bunch of different models to your data ald select the best one
-# -bb 100 = do 100 ultrafast bootstraps and place them on the ML tree
+# -bb 1000 = do 1000 ultrafast bootstraps and place them on the ML tree
+# -nt 4 = use 4 parallel threads (out of 32 possible on myco) to speed things up
 ```
 
 ## Build a tree for atp6
 
 ```bash
-iqtree -s atp6.fasta -m MFP -bb 100
+iqtree2 -s atp6.fasta -m MFP -bb 1000 -nt 4
 ```
 
 ## Build a tree for the concatenated data
 
 ```bash
-iqtree -s atp6.fasta -m MFP -bb 100
+iqtree2 -s concatenated_atp1_atp6.fasta -m MFP -bb 1000 -nt 4
 ```
+
+# After generating your trees, you will see a bunch of output.
+
+Three files ending in '.contree' are your bootstrap consensus trees. Pull these off of the server (drag/drop)
+
+You can open and edit these in FigTree. Select "Phoenix dactylifera" and reroot (outgroup).
+
+The files ending in 'iqtree' contain all the info from your analyses. Grab these as well.
+
+# Part 2. Coalescent analysis with SVDQuartets
+
+
 
 
 
