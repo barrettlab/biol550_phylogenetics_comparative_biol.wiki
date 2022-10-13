@@ -41,10 +41,10 @@ ls
 # I don't see anything (because there is nothing there yet)
 
 # lets move some data from 'datasets' to where I am (my present working directory)
-# Below: cp = 'copy'	../ = 'go up one level and into datasets'		*.fasta = a wildcard that corresponds to all files ending in '.fasta'
+# Below: cp = 'copy'	../ = 'go up one level and into datasets'		*.fasta, *.nex = a wildcard that corresponds to all files ending in '.fasta' or '.nex'
 
 cp ../datasets/*.fastq .
-
+cp ../datasets/*.nex
 # Now whats in this directory?
 
 ls
@@ -114,6 +114,41 @@ You can open and edit these in FigTree. Select "Phoenix dactylifera" and reroot 
 The files ending in 'iqtree' contain all the info from your analyses. Grab these as well.
 
 # Part 2. Coalescent analysis with SVDQuartets
+
+## start paup
+
+```bash
+paup4a168_ubuntu64
+```
+
+## read in a dataset, e.g.
+
+```bash
+execute Dataset_S4_ISSRseq_SNPs.nex
+```
+
+```bash
+## Run svdquartets with 500 std bootstraps, coalescent model (default), sampling all quartets
+svdq evalQuartets=all bootstrap=standard nreps=100 nthreads=10 treefile=striata_coalescent.tre;
+```
+
+```bash
+## Now run svdquartets with 500 std bootstraps, with the 'concatenation' model, sampling all quartets
+## This model treats the entire dataset as a single locus (e.g. all linked)
+svdq evalQuartets=all bootstrap=standard nreps=500 nthreads=28 treefile=striata_concatenated.tre;
+```
+
+```bash
+## Now, read in the trees you just calculated (may need to specify maxtrees limit, say, 10000)
+execute striata_coalescent.tre;
+
+## Compute 50% majority rule consensus of trees
+contree all/strict=no majrule=yes usetreewts=yes treefile=bootMajRule_10.tre;
+
+## Repeat the previous 2 steps for the concatenated tree analysis, but change the output name
+
+## Now you can edit the trees in Geneious or FigTree. You can select the node leading to all 'CA' accessions and reroot.
+```
 
 
 
