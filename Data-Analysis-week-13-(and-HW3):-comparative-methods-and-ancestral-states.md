@@ -1,5 +1,7 @@
+### Homework 3: Ancestral state reconstruction and comparative methods. We will use the genus [Hexalectris](http://www.theplantlist.org/browse/A/Orchidaceae/Hexalectris/) as a case study for ancestral state reconstruction. This is a leafless orchid genus found across North America (southern US and Mexico). This genus has now been placed in another, larger, closely related genus (Bletia), but in my opinion this is not well justified, so we will continue to call it Hexalectris. Some [photos](https://swbiodiversity.org/seinet/taxa/index.php?taxon=Hexalectris) and specimens. We are going to code the transition to obligate parasitism and loss of photosynthesis as both discrete characters based on the pseudogenization and loss of genes in the plastid genome as well as use a composite, continuous character of the degree of plastid genome degradation due to relaxed selective pressures and gene functional loss. See our [paper](https://academic.oup.com/mbe/article/36/9/1884/5486068) from a few years ago.
 
-# Load libraries
+
+# Load libraries in RStudio
 ### if library is not installed, then use e.g.  install.packages("picante")
 
 ```bash
@@ -9,9 +11,15 @@ library(geiger)
 library(picante)
 ```
 
+## Files needed:
+
+[Tree](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9982715/01_ultrametric.txt)
+
+[data](https://github.com/barrettlab/biol550_phylogenetics_comparative_biol/files/9982713/genes.csv)
+
 # read tree as newick
 ```bash
-tre<-read.tree("01_ultrametric.tre")
+tre<-read.tree("01_ultrametric.txt")
 
 # plot tree
 plot(tre)
@@ -30,7 +38,7 @@ is.ultrametric(tre)
 ```bash
 dat<-read.csv("genes.csv",header=TRUE)
 
-## In your data folder, open the .csv file in MS excel. What are the data? How are they coded?
+## In your data folder, open the .csv file in MS excel and have a look at it. What are the data? How are they coded?
 ```
 
 
@@ -138,6 +146,10 @@ nodelabels(node=1:tre$Nnode+Ntip(tre), pie=ndhArec$lik.anc,piecol=cols,cex=0.5)
 ## rpl16, a ribosomal protein subunit, e.g. a "housekeeping" gene not directly involved in photosynthesis
 
 ## [rpl16](https://www.uniprot.org/uniprotkb/P56793/entry)
+
+## psbA, a gene encoding subunit 1 of Photosystem II, which is directly involved in photosynthesis
+
+## [psbA](https://www.uniprot.org/uniprotkb/P48183/entry)
 
 # 15. HW3 Questions
 
