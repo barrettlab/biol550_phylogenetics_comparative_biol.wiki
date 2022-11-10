@@ -53,7 +53,7 @@ rownames(dat)<-dat$Species
 dat<-dat[match(tre$tip.label,rownames(dat)),]
 ```
 
-# 6. Create a vector of evidence for photosynthetic loss. Here, a functional gene = 0, a pseudogene = 1, and a gene loss = 2
+# 6. Continuous characters: Create a vector of evidence for photosynthetic loss. Here, a functional gene = 0, a pseudogene = 1, and a gene loss = 2
 
 ```bash
 sum2 <- dat$sum2
@@ -82,7 +82,7 @@ obj<-contMap(tre2,sum2,plot=TRUE)
 ```
 
 
-# 10a. We have plotted ancestral states of a continuous character, but now let's explore discrete characters.
+# 10a. Discrete characters: We have plotted ancestral states of a continuous character, but now let's explore discrete characters.
 ## We will first have a look at ndhA. Here is the function of that gene: [ndhA](https://www.uniprot.org/uniprotkb/Q37165/entry)
 
 ```bash
