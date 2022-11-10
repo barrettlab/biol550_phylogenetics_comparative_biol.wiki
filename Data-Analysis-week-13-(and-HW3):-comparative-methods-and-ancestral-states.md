@@ -155,13 +155,13 @@ nodelabels(node=1:tre$Nnode+Ntip(tre), pie=ndhArec$lik.anc,piecol=cols,cex=0.5)
 
 ## Continuous traits
 
-1. We made up a quick and dirty "composite" trait to quantify the evidence of photosynthetic loss in Hexalectris (explained above). Which taxa show the most/least evidence of photosynthetic degradation overall, in terms of gene losses/pseudogenes?
+1. We made up a quick and dirty "composite" trait to quantify the evidence of photosynthetic loss in Hexalectris (explained above). Which taxa show the most/least evidence of photosynthetic degradation overall, in terms of gene losses/pseudogenes? Include the figure you produced.
 
 2. Starting from the root of the tree, we have a leafy, autotrophic species (Bletia roezlii), then a reduced-leaf, heavily mycotrophic species, Basiphyllaea corallicola. How would you describe the process of plastid genome evolution from the "rainbow tree" figure you generated, starting from the root, and working your way through the tree to the tips?
 
 ## Discrete traits
 
-3. What is the effect of photosynthetic loss on the fates of the three genes for which you reconstructed ancestral states, given what you know about each gene (see links)?
+3. What is the effect of photosynthetic loss on the fates of the four genes for which you reconstructed ancestral states, given what you know about each gene (see links)? Include the figures you produce.
 
 4. How much certainty is there in general in the reconstruction of ancestral states for each gene (look at the pie charts)? What happens as you move deeper into the tree, and why do you think that is?
 
