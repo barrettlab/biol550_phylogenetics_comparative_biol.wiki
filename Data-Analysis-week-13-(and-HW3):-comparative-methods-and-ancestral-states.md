@@ -83,7 +83,7 @@ print(fit,printlen=10)
 # 9. Now, plot the ancestral states on the tree. This will create a "rainbow tree"
 
 ```bash
-obj<-contMap(tre2,sum2,plot=TRUE)
+obj<-contMap(tre,sum2,plot=TRUE)
 
 
 # Under 'export' you can save the file as a pdf or as other formats. Save the output.
