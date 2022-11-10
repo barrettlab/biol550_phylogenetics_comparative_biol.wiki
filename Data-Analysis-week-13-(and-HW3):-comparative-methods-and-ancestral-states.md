@@ -137,7 +137,7 @@ nodelabels(node=1:tre$Nnode+Ntip(tre), pie=ndhArec$lik.anc,piecol=cols,cex=0.5)
 # Under 'export' you can save the file as a pdf or as other formats. Save the output.
 ```
 
-# 14. Now, repeat the process for two other genes (repeat steps 10-13): atpA and psbA
+# 14. Now, repeat the process for three other genes (repeat steps 10-13): atpA, rpl16, and psbA, with different functions
 
 ## atpA, a subunit of the chloroplast thylakoid ATP synthase, which helps maintain a proton gradient across the thylakoid membrane
 
